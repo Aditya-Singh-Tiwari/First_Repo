@@ -192,25 +192,38 @@ void starPattern12(int n){
 void starPattern13(int);
 void starPattern13(int n){
     for(int i=0;i<n;i++){
-        for(int j=0;j>=i;j++){
+        for(int j=0;j<=i;j++){
             printf("*");    
         }
-        for(int j=0;j<(2*(n-i-1)-1);j++){
-            printf(" ");
+        for(int k=(n-1-i);k>0;k--){
+            printf("  ");
         }
-        for(int j=0;j<i;j++){
+        for(int l=0;l<=i;l++){
             printf("*");
         }
         printf("\n");
+    }
+    for(int m=0;m<n;m++){
+        for(int o=(n-m);o>0;o--){
+            printf("*");
+        }
+        for(int p=0;p<m;p++){
+            printf("  ");
+        }
+        for(int q=(n-m);q>0;q--){
+            printf("*");
+        }
+        printf("\n");
+        
     }
     
 }
 int main() {
     int n;
-    fflush(stdout);
     printf("Enter n:");
+    fflush(stdout);
     scanf("%d",&n);
-    starPattern12(n);
+    starPattern13(n);
     return 0;
 }
 
